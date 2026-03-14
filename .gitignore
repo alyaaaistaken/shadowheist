@@ -1,0 +1,14 @@
+# Compiled output
+*.exe
+*.o
+*.a
+
+# Raylib DLL (too large for git)
+raylib.dll
+
+# Save data
+savegame.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
